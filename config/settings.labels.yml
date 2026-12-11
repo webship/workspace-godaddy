@@ -8,3 +8,7 @@ api_secret:
 ssh_key:
   label: SSH key for the hosting account
   info: 'The private key the pulls and deploys use to reach the hosting account over SSH. Default: ~/.ssh/id_ed25519.'
+label:
+  label: Menu button name
+  info: The name of this plugin's button on each site row, instead of the provider's, in each language if you like. Empty keeps the provider's name.
+  languages: true

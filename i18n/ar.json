@@ -1,0 +1,17 @@
+{
+  "All DNS records": "كل سجلات DNS",
+  "Deploy with rsync…": "النشر عبر rsync…",
+  "GoDaddy": "GoDaddy",
+  "GODADDY": "GODADDY",
+  "Last 50 lines of error_log": "آخر 50 سطرًا من error_log",
+  "Link, domain and DNS": "الربط والنطاق وDNS",
+  "list failed": "فشل عرض القائمة",
+  "GoDaddy API key": "مفتاح GoDaddy API",
+  "A production API key from developer.godaddy.com → API Keys. Sent as sso-key KEY:SECRET.": "مفتاح API للإنتاج من developer.godaddy.com → API Keys. يُرسل بصيغة sso-key KEY:SECRET.",
+  "GoDaddy API secret": "سر GoDaddy API",
+  "The secret of that key.": "سر ذلك المفتاح.",
+  "SSH key for the hosting account": "مفتاح SSH لحساب الاستضافة",
+  "The private key the pulls and deploys use to reach the hosting account over SSH. Default: ~/.ssh/id_ed25519.": "المفتاح الخاص الذي تستخدمه عمليات السحب والنشر للوصول إلى حساب الاستضافة عبر SSH. الافتراضي: ~/.ssh/id_ed25519.",
+  "Menu button name": "اسم زر القائمة",
+  "The name of this plugin's button on each site row, instead of the provider's, in each language if you like. Empty keeps the provider's name.": "اسم زر هذه الإضافة في كل صف موقع بدلًا من اسم المزوّد، بكل لغة إن شئت. يُبقي الحقل الفارغ اسم المزوّد."
+}
