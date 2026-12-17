@@ -1,5 +1,9 @@
 # @webship.co/workspace-godaddy
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-godaddy) · [GitHub](https://github.com/webship/workspace-godaddy) · [Issues](https://github.com/webship/workspace-godaddy/issues) · [Releases](https://github.com/webship/workspace-godaddy/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/godaddy) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 GoDaddy for the [Webship Workspace](https://github.com/webship/workspace) dashboard: the **GODADDY**
 menu on every site row, a live-site chip on the project card, "Link to GoDaddy" when a new folder is
 made, and the `cmd-tools-godaddy.sh` command in every site workspace. A provider of
@@ -8,15 +12,17 @@ the environments modal, the get-database-and-files flow and the New-folder secti
 
 GoDaddy's API (developer.godaddy.com) answers for the domain and its DNS: the environments are the domain and the host names its A and CNAME records make live. The hosting account (Web Hosting, cPanel plans) is reached over SSH like any cPanel server, so the database, the files, the deploy and the log work the same way as `@webship.co/workspace-cpanel`. The link is `domain` for DNS only, or `domain,user@host:/remote/docroot` for the hosting too.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-godaddy
+bash core/scripts/plugins.sh --require @webship.co/workspace-godaddy
 bash core/scripts/plugins.sh --activate godaddy
 bash core/scripts/plugins.sh --install godaddy
 bash core/scripts/plugins.sh --configure godaddy      # core/config/plugin.godaddy.settings.yml
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require godaddy --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page.
 
